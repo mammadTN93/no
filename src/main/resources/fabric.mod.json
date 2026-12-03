@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "spellbook",
+  "version": "1.0.0",
+  "name": "Ritual Spell Book",
+  "description": "Summon a one-of-a-kind spell book and cast 100 spells in chat.",
+  "environment": "*",
+  "entrypoints": { "main": ["spellbook.SpellBookMod"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
